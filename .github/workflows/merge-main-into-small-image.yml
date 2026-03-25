@@ -13,8 +13,8 @@ on:
 jobs:
   merge-main-into-small-image:
     runs-on: ubuntu-latest
-    if: github.event.pull_request.merged == true
-    timeout-minutes: 3
+   # if: github.event.pull_request.merged == true
+    #timeout-minutes: 3
     
     steps:
     - uses: actions/checkout@v4
