@@ -26,5 +26,5 @@ jobs:
         git config user.email github-actions@github.com
         git fetch
         git checkout small-image
-        git merge main --no-ff --no-edit
+        git merge master --no-ff --no-edit
         git push origin small-image
